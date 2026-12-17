@@ -1,0 +1,3 @@
+-- Optional demo data: create a user through the app first, then replace USER_UUID below.
+-- INSERT INTO plants (user_id,name,species,location,watering_interval,last_watered,notes)
+-- VALUES ('USER_UUID','Monstera','Monstera deliciosa','Living room',7,CURRENT_DATE - 3,'Bright indirect light');

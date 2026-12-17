@@ -5,7 +5,7 @@ const API = "/api";
 const today = new Date().toISOString().slice(0,10);
 const prettyDate = (d) => d ? new Date(`${d}T00:00:00`).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}) : "—";
 const tokenKey = "greenify_token";
-const plantEmoji = ["🪴","🌿","🌱","🌵","🌸","🍃"];
+const plantEmoji = ["🌼","🌿","🌱","🌵","🌸","🍃"];
 const authHeaders = () => ({ "Content-Type":"application/json", Authorization:`Bearer ${localStorage.getItem(tokenKey)}` });
 
 function App() {
